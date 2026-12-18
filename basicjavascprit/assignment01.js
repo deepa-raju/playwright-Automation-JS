@@ -74,4 +74,4 @@ console.log(typeof userEmail);
 //null      - a variable is internally assigned an empty value (userEmail - object)
 
 
-
+//................assignment for variables................
